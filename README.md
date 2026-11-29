@@ -115,3 +115,11 @@ If your existing database uses different column names or extra required fields, 
 ## Academic Project
 
 This repository is prepared for the Pharmacy Management System academic project. Update this README with your course, semester, institution, guide name and repository URL if required by your department.
+
+
+<img width="1903" height="1032" alt="Screenshot 2026-11-26 212330" src="https://github.com/user-attachments/assets/5bef7f7a-3964-49a3-8daf-681047051fb9" />
+<img width="1521" height="927" alt="Screenshot 2026-11-26 212357" src="https://github.com/user-attachments/assets/e98cc95a-1529-4579-92eb-fb43302a3f7d" />
+<img width="1491" height="668" alt="Screenshot 2026-11-26 212415" src="https://github.com/user-attachments/assets/32745720-8eee-4e10-b2db-ff8f9ad36135" />
+
+
+
